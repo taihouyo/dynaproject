@@ -1,0 +1,28 @@
+.title_back {
+    background-image: url(../img/spino.webp);
+    background-repeat: no-repeat;
+    background-size: 100%;
+    background-position: center;
+}
+
+.back_post {
+    background-image: url(../img/albert.jpg);
+    background-size: 100%;
+}
+
+
+.back_header {
+    background-color: darkred;
+}
+
+.back_contact {
+    background-color: lightslategrey;
+}
+
+.nav_back {
+    background-color:lightblue;
+}
+
+.con_header {
+    background-color: thistle;
+}

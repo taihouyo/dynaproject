@@ -1,0 +1,27 @@
+@charset "utf-8";
+html, body { height: 100%; }
+img { border: none; }
+
+.big_title {
+    color: chartreuse;
+    font-size: 50px;
+}
+
+.leadtext {
+    color: rgb(42, 165, 44);
+    font-size: 100;
+}
+
+.smtitle {
+    color:royalblue;
+}
+
+.footer_text {
+    color: rgb(135, 128, 240);
+    font-size: 20px;
+}
+
+.con_font {
+    font-family:'游明朝';
+    font-size: 200px;
+}

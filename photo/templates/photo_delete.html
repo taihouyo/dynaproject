@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block title %}投稿削除ページ{% endblock %}
+    {% block contents %}
+    {% if request.user.is_superuser %}
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="col offset-3">
+                <form method="POST">
+                    <br>
+                    <p><h1 style="color: red;">※重要</h1>投稿者の同意を得ている又は不適切な投稿か確認のうえの削除ですか？</p>
+                    {% csrf_token %}
+                    <button class="btn btn-primary my-2" type="submit">はい、削除します</button>
+                    <a href="{% url 'photo:photo_detail' object.pk %}" class="btn btn-secondary my-2">キャンセル</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    {% else %}
+    <br>
+    <div class="container">
+        <div class="row">
+            <div class="col offset-3">
+                <form method="POST">
+                    <br>
+                    <p>本当に削除しますか？</p>
+                    {% csrf_token %}
+                    <button class="btn btn-primary my-2" type="submit">削除する</button>
+                    <a href="{% url 'photo:photo_detail' object.pk %}" class="btn btn-secondary my-2">キャンセル</a>
+                </form>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+    {% endblock %}
